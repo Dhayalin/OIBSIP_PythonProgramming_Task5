@@ -1,4 +1,4 @@
-# Nova Chat — FastAPI edition
+# Nova Chat — Real-Time Chat Application
 
 An advanced real-time chat application built on **FastAPI** with native
 WebSockets (no Socket.IO dependency). Same "Nova" dark/green look as the
